@@ -1,0 +1,51 @@
+# Verification output copied from the study's run logs
+
+## Compact format: fuzz with node-by-node check (later runs)
+fuzz  seeds 500000 .. 500050 ok 50 structures verified 50
+fuzz ASan+UBSan seeds 900000 .. 900007 ok 7 structures verified 7
+fuzz  seeds 1000000 .. 1000220 ok 220 structures verified 220
+
+## Plain format: fuzz
+plain-layout fuzz  seeds 2000000 .. 2000173 ok 173 models built 346
+plain-layout fuzz  seeds 2100000 .. 2100156 ok 156 models built 312
+plain-layout fuzz  seeds 2200000 .. 2200110 ok 110 models built 220
+plain-layout fuzz  seeds 2300000 .. 2300111 ok 111 models built 222
+plain-layout fuzz  seeds 2400000 .. 2400107 ok 107 models built 214
+plain-layout fuzz  seeds 2500000 .. 2500200 ok 200 models built 400
+plain-layout fuzz ASan+UBSan seeds 2600000 .. 2600116 ok 116 models built 232
+plain-layout fuzz ASan+UBSan seeds 2700000 .. 2700163 ok 163 models built 326
+
+## scikit-learn versions, after the 1.4 requirement was added
+sklearn 1.2.2 RandomForestClassifier ValueError scikit-learn 1.4 or newer is required
+sklearn 1.2.2 ExtraTreesClassifier ValueError scikit-learn 1.4 or newer is required
+sklearn 1.2.2 RandomForestClassifier ValueError scikit-learn 1.4 or newer is required
+sklearn 1.2.2 RandomForestRegressor ValueError scikit-learn 1.4 or newer is required
+sklearn 1.3.2 RandomForestClassifier ValueError scikit-learn 1.4 or newer is required
+sklearn 1.3.2 ExtraTreesClassifier ValueError scikit-learn 1.4 or newer is required
+sklearn 1.3.2 RandomForestClassifier ValueError scikit-learn 1.4 or newer is required
+sklearn 1.3.2 RandomForestRegressor ValueError scikit-learn 1.4 or newer is required
+sklearn 1.4.2 RandomForestClassifier leaf 1 equal True maxdiff 0
+sklearn 1.4.2 ExtraTreesClassifier leaf 3 equal True maxdiff 0
+sklearn 1.4.2 RandomForestClassifier leaf 3 equal True maxdiff 0
+sklearn 1.4.2 RandomForestRegressor leaf 1 equal True maxdiff 0
+sklearn 1.7.2 RandomForestClassifier leaf 1 equal True maxdiff 0
+sklearn 1.7.2 ExtraTreesClassifier leaf 3 equal True maxdiff 0
+sklearn 1.7.2 RandomForestClassifier leaf 3 equal True maxdiff 0
+sklearn 1.7.2 RandomForestRegressor leaf 1 equal True maxdiff 0
+sklearn 1.10.0 RandomForestClassifier leaf 1 equal True maxdiff 0
+sklearn 1.10.0 ExtraTreesClassifier leaf 3 equal True maxdiff 0
+sklearn 1.10.0 RandomForestClassifier leaf 3 equal True maxdiff 0
+sklearn 1.10.0 RandomForestRegressor leaf 1 equal True maxdiff 0
+
+## Unit tests (end)
+ok rejected: multi-output not supported
+ok rejected: count leaves leaf values are not class fractions: model trained before scikit-learn 1.4?
+ok rejected: old release scikit-learn 1.4 or newer is required
+all ok
+
+## Wide model
+wide model REFUSED nodes 4399890 sklearn MB 458 feature and threshold bits 10+19 exceed 28
+
+## Earlier fuzz runs of the compact format (counts as recorded at the time; logs not copied)
+2,359 configurations before a change to the converter and 329 after it, then 394 more, 77 of them under
+AddressSanitizer and UndefinedBehaviorSanitizer: no differences.

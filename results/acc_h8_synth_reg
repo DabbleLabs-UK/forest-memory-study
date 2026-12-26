@@ -1,0 +1,4 @@
+h8_synth_reg default (leaf 1): R2 0.93829 MAE 0.9831
+h8_synth_reg leaf 3 R2 0.93875 MAE 0.9795 nodes 2799594
+h8_synth_reg leaf 10 R2 0.93564 MAE 1.0021 nodes 787098
+h8_synth_reg HistGradientBoosting 300 iter R2 0.95432 MAE 0.8492 nodes 8357

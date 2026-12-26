@@ -1,0 +1,4 @@
+h2_power default (leaf 1): R2 0.99923 MAE 0.0151
+h2_power leaf 3 R2 0.99922 MAE 0.0153 nodes 8311412
+h2_power leaf 10 R2 0.99913 MAE 0.0165 nodes 2357786
+h2_power HistGradientBoosting 300 iter R2 0.99932 MAE 0.0169 nodes 18300

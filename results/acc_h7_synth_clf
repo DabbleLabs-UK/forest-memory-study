@@ -1,0 +1,4 @@
+h7_synth_clf default (leaf 1): acc 0.7769
+h7_synth_clf leaf 3 acc 0.7689 nodes 2193582
+h7_synth_clf leaf 10 acc 0.7396 nodes 771148
+h7_synth_clf HistGradientBoosting 300 iter acc 0.8369 nodes 183000
